@@ -1,0 +1,9 @@
+.git
+.gitignore
+.vagrant
+docs
+provision
+README.md
+Vagrantfile
+Jenkinsfile
+*.log
